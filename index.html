@@ -24,7 +24,8 @@
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/custom.css"> 
 </head>
 
 <body class="index-page">
@@ -56,7 +57,7 @@
       <div class="container" data-aos="zoom-out">
         <div class="row justify-content-center">
           <div class="col-lg-9">
-            <h2>Evgin Dogan</h2>
+            <h2 id="my-name">Evgin Dogan</h2>
             <p>I'm <span class="typed" data-typed-items="Software Developer">Software Developer</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
             <div class="social-links">
               <a href="#"><i class="bi bi-twitter-x"></i></a>
@@ -197,7 +198,7 @@
               <h4>Evgin Dogan</h4>              <ul>
                 <li>Vilnius, LT</li>
                 <li>+(370) 000-0000</li>
-                <li>evgin.dogan@email.com</li>
+                <li>ed.ed@email.com</li>
               </ul>
             </div><!-- Edn Resume Item -->
 
@@ -310,7 +311,7 @@
             </div><!-- End Section Title -->
 
             <!-- Table -->
-            <table class="table table-bordered table-striped mt-4">
+            <table class="table table-bordered table-striped table-hover mt-4">
                 <thead class="table-light">
                     <tr>
                         <th>Service Name</th>
@@ -367,17 +368,16 @@
             <div class="d-flex flex-column align-items-center mt-5 mb-4">
             
               <video controls style="width: 576px; height: 324px; max-width: 100%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); margin-bottom: 20px;">
-                <source src="video.mp4" type="video/mp4">
+                <source src="assets/media/video.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
 
               <audio controls style="width: 100%; max-width: 400px; margin-bottom: 20px;">
-                <source src="audio.mp3" type="audio/mpeg">
+                <source src="assets/media/audio.mp3" type="audio/mpeg">
                 Your browser does not support the audio element.
               </audio>
 
               <iframe width="720" height="405" src="https://www.youtube.com/embed/BoUVIhtqjAw" title="The Best Tech Stack for Web Development in 2025" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 
             </div>
           
@@ -450,7 +450,7 @@
                   <div class="error-message"></div>
                   <div class="sent-message">Your message has been sent. Thank you!</div>
 
-                  <button type="submit">Send Message</button>
+                  <button class="btn" type="submit">Send Message</button>
                 </div>
 
               </div>
@@ -468,7 +468,7 @@
   <footer id="footer" class="footer position-relative light-background">
     <div class="container">
       <h3 class="sitename">Evgin Dogan</h3>
-      <p>Computer Engineering student at Vilnius TECH</p>
+      <p style="text-align: center;">Computer Engineering student at Vilnius TECH</p>
       <div class="social-links d-flex justify-content-center">
         <a href=""><i class="bi bi-twitter-x"></i></a>
         <a href=""><i class="bi bi-facebook"></i></a>
