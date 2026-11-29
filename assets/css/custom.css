@@ -198,13 +198,6 @@ table {
 
 
 
-video, audio {
-    z-index: 99 !important;
-    
-}
-
-
-
 th, td {
   border: 1px solid #ddd;
   padding: 12px 15px;
