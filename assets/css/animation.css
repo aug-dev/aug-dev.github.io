@@ -1,0 +1,84 @@
+/* gradient background */
+#services {
+  background: linear-gradient(-45deg, #fff59d, #90caf9, #fff59d, #90caf9);
+  background-size: 400% 400%;
+  animation: services-gradient 12s ease infinite;
+}
+
+@keyframes services-gradient {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+/* animated shapes */
+#about {
+    position: relative; 
+}
+
+#about .container {
+    position: relative;
+    z-index: 1; 
+}
+
+.about-shape {
+    position: absolute;
+    z-index: 0;
+    opacity: 0.8;
+}
+
+.shape-circle {
+  top: 40px;
+  left: 8%;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #3498db;
+  animation: shape-float 4s ease-in-out infinite;
+}
+
+.shape-triangle {
+  top: 40px;
+  right: 8%;
+  width: 0;
+  height: 0;
+  border-left: 30px solid transparent;
+  border-right: 30px solid transparent;
+  border-bottom: 52px solid #e74c3c;
+  animation: shape-spin 8s linear infinite;
+}
+
+.shape-square {
+  bottom: 40px;
+  left: 10%;
+  width: 50px;
+  height: 50px;
+  background: #2ecc71;
+  animation: shape-pulse 3s ease-in-out infinite;
+}
+
+.shape-ring {
+  bottom: 40px;
+  right: 10%;
+  width: 60px;
+  height: 60px;
+  border: 10px solid #f1c40f;
+  border-radius: 50%;
+  animation: shape-float 5s ease-in-out 1s infinite;
+}
+
+@keyframes shape-float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-20px); }
+}
+
+@keyframes shape-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes shape-pulse {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.4); }
+}

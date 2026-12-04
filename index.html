@@ -25,7 +25,8 @@
 
   <!-- Main CSS File -->
   <link rel="stylesheet" href="assets/css/main.css">
-  <link rel="stylesheet" href="assets/css/custom.css"> 
+  <link rel="stylesheet" href="assets/css/custom.css">
+    <link rel="stylesheet" href="assets/css/animation.css">
 </head>
 
 <body class="index-page">
@@ -41,6 +42,7 @@
         <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i><span>Resume</span></a></li>
         <li><a href="#portfolio"><i class="bi bi-images navicon"></i><span>Portfolio</span></a></li>
         <li><a href="#services"><i class="bi bi-hdd-stack navicon"></i><span>Services</span></a></li>
+        <li><a href="#progress"><i class="bi bi-p-square"></i><span>Progress</span></a></li>
         <li><a href="#contact"><i class="bi bi-envelope navicon"></i><span>Contact</span></a></li>
       </ul>
     </nav>
@@ -69,10 +71,17 @@
         </div>
       </div>
 
-    </section><!-- /Hero Section -->
+    </section>
+    <!-- /Hero Section -->
+
 
     <!-- About Section -->
     <section id="about" class="about section">
+      
+      <div class="about-shape shape-circle"></div>
+      <div class="about-shape shape-triangle"></div>
+      <div class="about-shape shape-square"></div>
+      <div class="about-shape shape-ring"></div>
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
@@ -99,7 +108,7 @@
               </div>
               <div class="col-lg-6">
                 <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>evgin-dogan@email.com</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>ed-ed@email.com</span></li>
                   <li><i class="bi bi-chevron-right"></i> <strong>Remote/Hybrid:</strong> <span>Available</span></li>
                 </ul>
               </div>
@@ -195,7 +204,8 @@
             <h3 class="resume-title">Summary</h3>
 
             <div class="resume-item pb-0">
-              <h4>Evgin Dogan</h4>              <ul>
+              <h4>Evgin Dogan</h4>
+              <ul>
                 <li>Vilnius, LT</li>
                 <li>+(370) 000-0000</li>
                 <li>ed.ed@email.com</li>
@@ -386,6 +396,92 @@
 
     </section>
 
+
+    <!-- Progress module -->
+    <section id="progress" class="skill-module">
+
+      <!-- Progress Title -->
+      <div class="container section-title text-center" data-aos="fade-up">
+        <h2>Progress</h2>
+      </div>
+      <!-- End Progress Title -->
+      <h2>User Competency Progress Module</h2>
+      <p class="intro">My web development skills, XPs and levels.</p>
+  
+      <!-- XP, level, rank -->
+      <h3>Experience</h3>
+      <div class="stat-row">
+        <div class="stat-box"><span>Total XP</span><strong>120 XP</strong></div>
+        <div class="stat-box"><span>Level</span><strong>Level 2</strong></div>
+        <div class="stat-box"><span>Rank</span><strong>Trainee</strong></div>
+      </div>
+  
+      <!-- XP progress bar -->
+      <div class="xp-progress">
+        <p class="xp-info"><span>Progress to Level 3</span><span>80% (120 / 150 XP)</span></p>
+        <div class="xp-bar"><div class="xp-bar-fill"></div></div>
+      </div>
+  
+      <!-- Statistics -->
+      <h3>Statistics</h3>
+      <div class="stat-row">
+        <div class="stat-box"><span>Total skills</span><strong>8</strong></div>
+        <div class="stat-box"><span>Completed skills</span><strong>3</strong></div>
+        <div class="stat-box"><span>Completion rate</span><strong>38%</strong></div>
+      </div>
+  
+      <!-- Skill Kanban board -->
+      <h3>Skill Kanban Board</h3>
+      <div class="skill-board">
+  
+        <div class="board-column col-planned">
+          <h4>Planned <span>3 skills</span></h4>
+          <div class="skill-card">
+            <strong>Accessibility</strong>
+            <div class="skill-meta"><span class="skill-status">Planned</span><span>40 XP</span></div>
+          </div>
+          <div class="skill-card">
+            <strong>Git &amp; GitHub</strong>
+            <div class="skill-meta"><span class="skill-status">Planned</span><span>30 XP</span></div>
+          </div>
+          <div class="skill-card">
+            <strong>Local Storage</strong>
+            <div class="skill-meta"><span class="skill-status">Planned</span><span>20 XP</span></div>
+          </div>
+        </div>
+  
+        <div class="board-column col-progress">
+          <h4>In Progress <span>2 skills</span></h4>
+          <div class="skill-card">
+            <strong>JavaScript Basics</strong>
+            <div class="skill-meta"><span class="skill-status">In Progress</span><span>60 XP</span></div>
+          </div>
+          <div class="skill-card">
+            <strong>Responsive Design</strong>
+            <div class="skill-meta"><span class="skill-status">In Progress</span><span>50 XP</span></div>
+          </div>
+        </div>
+  
+        <div class="board-column col-completed">
+          <h4>Completed <span>3 skills</span></h4>
+          <div class="skill-card">
+            <strong>HTML Structure</strong>
+            <div class="skill-meta"><span class="skill-status">Completed</span><span>30 XP</span></div>
+          </div>
+          <div class="skill-card">
+            <strong>CSS Layout</strong>
+            <div class="skill-meta"><span class="skill-status">Completed</span><span>40 XP</span></div>
+          </div>
+          <div class="skill-card">
+            <strong>Form Validation</strong>
+            <div class="skill-meta"><span class="skill-status">Completed</span><span>50 XP</span></div>
+          </div>
+        </div>
+  
+      </div>
+    </section>
+
+
     <!-- Contact Section -->
     <section id="contact" class="contact section">
 
@@ -419,7 +515,7 @@
               <i class="bi bi-envelope flex-shrink-0"></i>
               <div>
                 <h3>Email Me</h3>
-                <p>evgin-dogan@email.com</p>
+                <p>ed-ed@email.com</p>
               </div>
             </div><!-- End Info Item -->
 
