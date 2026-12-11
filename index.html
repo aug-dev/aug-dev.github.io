@@ -26,7 +26,7 @@
   <!-- Main CSS File -->
   <link rel="stylesheet" href="assets/css/main.css">
   <link rel="stylesheet" href="assets/css/custom.css">
-    <link rel="stylesheet" href="assets/css/animation.css">
+  <link rel="stylesheet" href="assets/css/animation.css">
 </head>
 
 <body class="index-page">
@@ -485,79 +485,86 @@
     <!-- Contact Section -->
     <section id="contact" class="contact section">
 
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
+      <div class="container section-title text-center" data-aos="fade-up">
         <h2>Contact</h2>
-      </div><!-- End Section Title -->
-
+      </div>
+      
+      <!-- Eğer sol taraftaki adres/telefon kısmını sildiyseniz, formun orta görünmesi için bu container ve row yapısı gereklidir -->
       <div class="container" data-aos="fade" data-aos-delay="100">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-4">
-            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
-              <i class="bi bi-geo-alt flex-shrink-0"></i>
-              <div>
-                <h3>Address</h3>
-                <p>###### Street, Vilnius, Lithuania</p>
-              </div>
-            </div><!-- End Info Item -->
-
-            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
-              <i class="bi bi-telephone flex-shrink-0"></i>
-              <div>
-                <h3>Call Me</h3>
-                <p>+370 000 0000</p>
-              </div>
-            </div><!-- End Info Item -->
-
-            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
-              <i class="bi bi-envelope flex-shrink-0"></i>
-              <div>
-                <h3>Email Me</h3>
-                <p>ed-ed@email.com</p>
-              </div>
-            </div><!-- End Info Item -->
-
-          </div>
-
-          <div class="col-lg-8">
-            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+        <div class="row gy-4 justify-content-center"> <!-- justify-content-center: Row içindekileri ortalar -->
+          
+          <!-- DİKKAT: mx-auto sınıfı eklendi, bu formu ortalar -->
+          <div class="col-lg-8 mx-auto">
+            
+            <form id="contactForm" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
               <div class="row gy-4">
 
+                <!-- First Name -->
                 <div class="col-md-6">
-                  <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                  <input type="text" name="firstName" class="form-control" placeholder="First Name" required="">
+                  <div class="field-error" style="color: red; font-size: 0.8rem;"></div>
                 </div>
 
-                <div class="col-md-6 ">
-                  <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                <!-- Last Name -->
+                <div class="col-md-6">
+                  <input type="text" name="lastName" class="form-control" placeholder="Last Name" required="">
+                  <div class="field-error" style="color: red; font-size: 0.8rem;"></div>
                 </div>
 
+                <!-- Email -->
+                <div class="col-md-6">
+                  <input type="email" name="email" class="form-control" placeholder="Email Address" required="">
+                  <div class="field-error" style="color: red; font-size: 0.8rem;"></div>
+                </div>
+
+                <!-- Phone -->
+                <div class="col-md-6">
+                  <input type="text" id="phone" name="phone" class="form-control" placeholder="Phone Number (+370 6xx xxxxx)" required="">
+                  <div class="field-error" style="color: red; font-size: 0.8rem;"></div>
+                </div>
+
+                <!-- Address -->
                 <div class="col-md-12">
-                  <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                  <input type="text" name="address" class="form-control" placeholder="Address" required="">
+                  <div class="field-error" style="color: red; font-size: 0.8rem;"></div>
                 </div>
 
-                <div class="col-md-12">
-                  <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+                <!-- Rating Questions (1-10) -->
+                <div class="col-md-4">
+                  <label>Rating 1 (1-10)</label>
+                  <input type="number" name="rating1" class="form-control" min="1" max="10" required="">
+                  <div class="field-error" style="color: red; font-size: 0.8rem;"></div>
+                </div>
+                <div class="col-md-4">
+                  <label>Rating 2 (1-10)</label>
+                  <input type="number" name="rating2" class="form-control" min="1" max="10" required="">
+                  <div class="field-error" style="color: red; font-size: 0.8rem;"></div>
+                </div>
+                <div class="col-md-4">
+                  <label>Rating 3 (1-10)</label>
+                  <input type="number" name="rating3" class="form-control" min="1" max="10" required="">
+                  <div class="field-error" style="color: red; font-size: 0.8rem;"></div>
                 </div>
 
-                <div class="col-md-12 text-center">
-                  <div class="loading">Loading</div>
-                  <div class="error-message"></div>
-                  <div class="sent-message">Your message has been sent. Thank you!</div>
+                <!-- Buttons ve Result Area -->
+                <div class="col-md-12 text-center mt-4">
+                  <button type="button" id="clearBtn" class="btn btn-secondary">Clear</button>
+                  <button type="submit" id="submitBtn" class="btn btn-primary" disabled>Send Message</button>
+                </div>
 
-                  <button class="btn" type="submit">Send Message</button>
+                <!-- Sonuçların gösterileceği alan -->
+                <div class="col-md-12 mt-4">
+                  <div id="result" class="p-3 bg-light border rounded"></div>
                 </div>
 
               </div>
             </form>
-          </div><!-- End Contact Form -->
-
+          </div>
+          
         </div>
-
       </div>
-
-    </section><!-- /Contact Section -->
+      
+    </section>
 
   </main>
 
@@ -602,6 +609,7 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/custom.js"></script>
 
 </body>
 </html>
